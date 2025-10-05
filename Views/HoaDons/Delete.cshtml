@@ -1,0 +1,35 @@
+﻿@model Lab07_LTW.Models.HoaDon
+
+@{
+    ViewData["Title"] = "Xóa hóa đơn";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">Xác nhận xóa hóa đơn</h4>
+        </div>
+        <div class="card-body">
+            <h5 class="text-center mb-3">Bạn có chắc chắn muốn xóa hóa đơn <strong>@Model.MaHoaDon</strong>?</h5>
+
+            <dl class="row">
+                <dt class="col-sm-3">Khách hàng</dt>
+                <dd class="col-sm-9">@Model.HoTenKhachHang</dd>
+
+                <dt class="col-sm-3">Ngày hóa đơn</dt>
+                <dd class="col-sm-9">@Model.NgayHoaDon?.ToString("dd/MM/yyyy")</dd>
+
+                <dt class="col-sm-3">Tổng trị giá</dt>
+                <dd class="col-sm-9">@Model.TongTriGia?.ToString("N0") đ</dd>
+            </dl>
+
+            <form asp-action="Delete" method="post">
+                <input type="hidden" asp-for="Id" />
+                <div class="d-flex justify-content-between mt-4">
+                    <a asp-action="Index" class="btn btn-secondary px-4">← Quay lại</a>
+                    <button type="submit" class="btn btn-danger px-4">🗑️ Xóa</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,33 @@
+﻿@model Lab07_LTW.Models.SanPham
+
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">Xác nhận xóa sản phẩm</h4>
+        </div>
+
+        <div class="card-body">
+            <h5 class="text-center mb-3">Bạn có chắc chắn muốn xóa sản phẩm <strong>@Model.TenSanPham</strong>?</h5>
+
+            <dl class="row">
+                <dt class="col-sm-3">Mã sản phẩm</dt>
+                <dd class="col-sm-9">@Model.MaSanPham</dd>
+
+                <dt class="col-sm-3">Đơn giá</dt>
+                <dd class="col-sm-9">@Model.DonGia?.ToString("N0") đ</dd>
+            </dl>
+
+            <form asp-action="DeleteConfirmed" method="post">
+                <input type="hidden" asp-for="Id" />
+                <div class="d-flex justify-content-between mt-4">
+                    <a asp-action="Index" class="btn btn-secondary px-4">← Quay lại</a>
+                    <button type="submit" class="btn btn-danger px-4">🗑️ Xóa</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

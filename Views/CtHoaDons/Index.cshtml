@@ -1,0 +1,50 @@
+﻿@model IEnumerable<Lab07_LTW.Models.CtHoaDon>
+
+@{
+    ViewData["Title"] = "Danh sách chi tiết hóa đơn";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+            <h4 class="mb-0">📋 Danh sách chi tiết hóa đơn</h4>
+            <a asp-action="Create" class="btn btn-light text-primary fw-semibold">➕ Thêm chi tiết</a>
+        </div>
+
+        <div class="card-body">
+            <table class="table table-hover align-middle">
+                <thead class="table-primary text-center">
+                    <tr>
+                        <th>ID</th>
+                        <th>Hóa đơn</th>
+                        <th>Sản phẩm</th>
+                        <th>Số lượng mua</th>
+                        <th>Đơn giá mua</th>
+                        <th>Thành tiền</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody class="text-center">
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.Id</td>
+                            <td>@item.HoaDon?.MaHoaDon ?? item.HoaDonId</td>
+                            <td>@item.SanPham?.TenSanPham ?? item.SanPhamId</td>
+                            <td>@item.SoLuongMua</td>
+                            <td>@item.DonGiaMua?.ToString("N0") đ</td>
+                            <td>@item.ThanhTien?.ToString("N0") đ</td>
+                            <td>@(item.TrangThai == 1 ? "Hoạt động" : "Ẩn")</td>
+                            <td>
+                                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm text-white">👁️Xem</a>
+                                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm text-white">✏️Sửa</a>
+                                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">🗑️Xóa</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,37 @@
+﻿@model Lab07_LTW.Models.QuanTri
+
+@{
+    ViewData["Title"] = "Chi tiết quản trị viên";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-info text-white">
+            <h4 class="mb-0">Chi tiết quản trị viên</h4>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">ID</dt>
+                <dd class="col-sm-9">@Model.Id</dd>
+
+                <dt class="col-sm-3">Tài khoản</dt>
+                <dd class="col-sm-9">@Model.TaiKhoan</dd>
+
+                <dt class="col-sm-3">Mật khẩu</dt>
+                <dd class="col-sm-9">
+                    <code>@Model.MatKhau</code>
+                </dd>
+
+                <dt class="col-sm-3">Trạng thái</dt>
+                <dd class="col-sm-9">
+                    @(Model.TrangThai == 1 ? "Hoạt động" : "Bị khóa")
+                </dd>
+            </dl>
+
+            <div class="d-flex justify-content-between mt-4">
+                <a asp-action="Index" class="btn btn-secondary">← Quay lại</a>
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">✏️ Sửa</a>
+            </div>
+        </div>
+    </div>
+</div>

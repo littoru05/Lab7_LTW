@@ -1,0 +1,55 @@
+﻿@model Lab07_LTW.Models.SanPham
+
+@{
+    ViewData["Title"] = "Thêm sản phẩm";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-success text-white">
+            <h4 class="mb-0">Thêm sản phẩm mới</h4>
+        </div>
+
+        <div class="card-body">
+            <form asp-action="Create" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label asp-for="MaSanPham" class="form-label"></label>
+                    <input asp-for="MaSanPham" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="TenSanPham" class="form-label"></label>
+                    <input asp-for="TenSanPham" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="HinhAnh" class="form-label"></label>
+                    <input asp-for="HinhAnh" type="file" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="SoLuong" class="form-label"></label>
+                    <input asp-for="SoLuong" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="DonGia" class="form-label"></label>
+                    <input asp-for="DonGia" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="TrangThai" class="form-label"></label>
+                    <select asp-for="TrangThai" class="form-select">
+                        <option value="1">Còn hàng</option>
+                        <option value="0">Hết hàng</option>
+                    </select>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-secondary">← Quay lại</a>
+                    <button type="submit" class="btn btn-success">💾 Lưu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

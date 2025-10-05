@@ -1,0 +1,41 @@
+﻿@model Lab07_LTW.Models.CtHoaDon
+
+@{
+    ViewData["Title"] = "Xóa chi tiết hóa đơn";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-danger text-white">
+            <h4 class="mb-0">🗑️ Xóa chi tiết hóa đơn</h4>
+        </div>
+
+        <div class="card-body">
+            <p>Bạn có chắc chắn muốn xóa mục này không?</p>
+            <dl class="row">
+                <dt class="col-sm-4">ID</dt>
+                <dd class="col-sm-8">@Model.Id</dd>
+
+                <dt class="col-sm-4">Hóa đơn</dt>
+                <dd class="col-sm-8">@Model.HoaDon?.MaHoaDon ?? Model.HoaDonId</dd>
+
+                <dt class="col-sm-4">Sản phẩm</dt>
+                <dd class="col-sm-8">@Model.SanPham?.TenSanPham ?? Model.SanPhamId</dd>
+
+                <dt class="col-sm-4">Số lượng mua</dt>
+                <dd class="col-sm-8">@Model.SoLuongMua</dd>
+
+                <dt class="col-sm-4">Đơn giá mua</dt>
+                <dd class="col-sm-8">@Model.DonGiaMua?.ToString("N0") đ</dd>
+            </dl>
+
+            <form asp-action="DeleteConfirmed">
+                <input type="hidden" asp-for="Id" />
+                <div class="d-flex justify-content-end">
+                    <button type="submit" class="btn btn-danger me-2">Xóa</button>
+                    <a asp-action="Index" class="btn btn-secondary">← Hủy</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

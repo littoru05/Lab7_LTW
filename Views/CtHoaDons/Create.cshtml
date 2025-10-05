@@ -1,0 +1,45 @@
+﻿@model Lab07_LTW.Models.CtHoaDon
+
+@{
+    ViewData["Title"] = "Thêm chi tiết hóa đơn";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-success text-white">
+            <h4 class="mb-0">➕ Thêm chi tiết hóa đơn</h4>
+        </div>
+
+        <div class="card-body">
+            <form asp-action="Create">
+                <div class="mb-3">
+                    <label class="form-label">Hóa đơn</label>
+                    <select asp-for="HoaDonId" asp-items="ViewBag.HoaDonId" class="form-select"></select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Sản phẩm</label>
+                    <select asp-for="SanPhamId" asp-items="ViewBag.SanPhamId" class="form-select"></select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Số lượng mua</label>
+                    <input asp-for="SoLuongMua" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Đơn giá mua</label>
+                    <input asp-for="DonGiaMua" class="form-control" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Trạng thái</label>
+                    <select asp-for="TrangThai" class="form-select">
+                        <option value="1">Hoạt động</option>
+                        <option value="0">Ẩn</option>
+                    </select>
+                </div>
+                <div class="d-flex justify-content-end">
+                    <button type="submit" class="btn btn-success me-2">💾 Lưu</button>
+                    <a asp-action="Index" class="btn btn-secondary">← Quay lại</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

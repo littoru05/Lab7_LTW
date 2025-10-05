@@ -1,0 +1,795 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\quantris\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\quantris\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\quantris\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\quantris\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\quantris\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\quantris\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\quantris\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\quantris\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\quantris\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\quantris\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\sanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\sanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\sanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\sanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\quantri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\quantri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\khachhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\khachhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\khachhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\khachhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\khachhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\khachhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\cthoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\cthoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\cthoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\cthoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\cthoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\cthoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\cthoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\cthoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\cthoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\cthoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\cthoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\cthoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\hoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\hoadons\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\hoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\hoadons\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\controllers\\hoadonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:controllers\\hoadonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\hoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\hoadons\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\hoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\hoadons\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\hoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\hoadons\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\controllers\\cthoadonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:controllers\\cthoadonscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\k64cnt2dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\k64cnt2dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\models\\loaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:models\\loaisanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\loaisanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\loaisanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\loaisanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\loaisanphams\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\loaisanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\loaisanphams\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\loaisanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\loaisanphams\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\views\\loaisanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:views\\loaisanphams\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\controllers\\loaisanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:controllers\\loaisanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|d:\\university\\l\u1EADp tr\u00ECnh web\\lab07_ltw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311D0513-23B3-41EA-9D13-6066AB9E39C0}|Lab07_LTW.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuanTris\\Delete.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Delete.cshtml*",
+              "RelativeToolTip": "Views\\QuanTris\\Delete.cshtml*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:22:16.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuanTris\\Edit.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Edit.cshtml*",
+              "RelativeToolTip": "Views\\QuanTris\\Edit.cshtml*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:22:11.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuanTris\\Details.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Details.cshtml*",
+              "RelativeToolTip": "Views\\QuanTris\\Details.cshtml*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:56.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuanTris\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Index.cshtml*",
+              "RelativeToolTip": "Views\\QuanTris\\Index.cshtml*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:42.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\QuanTris\\Create.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\QuanTris\\Create.cshtml*",
+              "RelativeToolTip": "Views\\QuanTris\\Create.cshtml*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:41.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Delete.cshtml*",
+              "RelativeToolTip": "Views\\SanPhams\\Delete.cshtml*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:35.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Edit.cshtml*",
+              "RelativeToolTip": "Views\\SanPhams\\Edit.cshtml*",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:30.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Create.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Create.cshtml*",
+              "RelativeToolTip": "Views\\SanPhams\\Create.cshtml*",
+              "ViewState": "AgIAACUAAAAAAAAAAAAqwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:24.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Details.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Details.cshtml*",
+              "RelativeToolTip": "Views\\SanPhams\\Details.cshtml*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:18.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\SanPhams\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\SanPhams\\Index.cshtml*",
+              "RelativeToolTip": "Views\\SanPhams\\Index.cshtml*",
+              "ViewState": "AgIAACwAAAAAAAAAAAAqwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:21:03.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuanTri.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\QuanTri.cs",
+              "RelativeDocumentMoniker": "Models\\QuanTri.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\QuanTri.cs",
+              "RelativeToolTip": "Models\\QuanTri.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:20:38.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\SanPham.cs",
+              "RelativeToolTip": "Models\\SanPham.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:20:31.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\KhachHangs\\Delete.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Delete.cshtml",
+              "RelativeToolTip": "Views\\KhachHangs\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:19:48.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\KhachHangs\\Edit.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Edit.cshtml",
+              "RelativeToolTip": "Views\\KhachHangs\\Edit.cshtml",
+              "ViewState": "AgIAACwAAAAAAAAAAAAqwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:19:42.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\KhachHangs\\Create.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Create.cshtml",
+              "RelativeToolTip": "Views\\KhachHangs\\Create.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:19:35.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\KhachHangs\\Details.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Details.cshtml",
+              "RelativeToolTip": "Views\\KhachHangs\\Details.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:19:29.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\KhachHangs\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\KhachHangs\\Index.cshtml*",
+              "RelativeToolTip": "Views\\KhachHangs\\Index.cshtml*",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwCwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:19:23.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "Models\\KhachHang.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\KhachHang.cs",
+              "RelativeToolTip": "Models\\KhachHang.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:19:00.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\CtHoaDons\\Create.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Create.cshtml",
+              "RelativeToolTip": "Views\\CtHoaDons\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:18:05.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\CtHoaDons\\Edit.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Edit.cshtml",
+              "RelativeToolTip": "Views\\CtHoaDons\\Edit.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:17:14.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\CtHoaDons\\Delete.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Delete.cshtml",
+              "RelativeToolTip": "Views\\CtHoaDons\\Delete.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:17:11.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:15:56.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\CtHoaDons\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Index.cshtml",
+              "RelativeToolTip": "Views\\CtHoaDons\\Index.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCkAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:14:46.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\CtHoaDons\\Details.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\CtHoaDons\\Details.cshtml",
+              "RelativeToolTip": "Views\\CtHoaDons\\Details.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:13:52.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\HoaDons\\Details.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Details.cshtml",
+              "RelativeToolTip": "Views\\HoaDons\\Details.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:12:44.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\HoaDons\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Index.cshtml",
+              "RelativeToolTip": "Views\\HoaDons\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T06:11:33.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HoaDonsController.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\HoaDonsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HoaDonsController.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\HoaDonsController.cs",
+              "RelativeToolTip": "Controllers\\HoaDonsController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T06:08:00.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\HoaDons\\Delete.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Delete.cshtml",
+              "RelativeToolTip": "Views\\HoaDons\\Delete.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwBkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T05:06:23.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CtHoaDon.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\CtHoaDon.cs",
+              "RelativeDocumentMoniker": "Models\\CtHoaDon.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\CtHoaDon.cs",
+              "RelativeToolTip": "Models\\CtHoaDon.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:48:28.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\HoaDons\\Edit.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Edit.cshtml",
+              "RelativeToolTip": "Views\\HoaDons\\Edit.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAqwFEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T05:04:29.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\HoaDons\\Create.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\HoaDons\\Create.cshtml",
+              "RelativeToolTip": "Views\\HoaDons\\Create.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:51:16.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\HoaDon.cs",
+              "RelativeDocumentMoniker": "Models\\HoaDon.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\HoaDon.cs",
+              "RelativeToolTip": "Models\\HoaDon.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:55:39.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CtHoaDonsController.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\CtHoaDonsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CtHoaDonsController.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\CtHoaDonsController.cs",
+              "RelativeToolTip": "Controllers\\CtHoaDonsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:49:53.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoaiSanPham.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\LoaiSanPham.cs",
+              "RelativeDocumentMoniker": "Models\\LoaiSanPham.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\LoaiSanPham.cs",
+              "RelativeToolTip": "Models\\LoaiSanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:48:42.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:34:40.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "K64cnt2dbContext.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\K64cnt2dbContext.cs",
+              "RelativeDocumentMoniker": "Models\\K64cnt2dbContext.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Models\\K64cnt2dbContext.cs",
+              "RelativeToolTip": "Models\\K64cnt2dbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA7wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:00:40.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:47:05.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\LoaiSanPhams\\Edit.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Edit.cshtml",
+              "RelativeToolTip": "Views\\LoaiSanPhams\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:38:50.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\LoaiSanPhams\\Index.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Index.cshtml",
+              "RelativeToolTip": "Views\\LoaiSanPhams\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:38:57.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\LoaiSanPhams\\Details.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Details.cshtml",
+              "RelativeToolTip": "Views\\LoaiSanPhams\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:38:46.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\LoaiSanPhams\\Delete.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Delete.cshtml",
+              "RelativeToolTip": "Views\\LoaiSanPhams\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:38:40.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\LoaiSanPhams\\Create.cshtml",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Views\\LoaiSanPhams\\Create.cshtml",
+              "RelativeToolTip": "Views\\LoaiSanPhams\\Create.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-05T04:36:40.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "LoaiSanPhamsController.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\LoaiSanPhamsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoaiSanPhamsController.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Controllers\\LoaiSanPhamsController.cs",
+              "RelativeToolTip": "Controllers\\LoaiSanPhamsController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:35:59.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-05T04:15:48.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\University\\L\u1EADp tr\u00ECnh web\\Lab07_LTW\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-05T04:15:13.781Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 187,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

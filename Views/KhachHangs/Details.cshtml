@@ -1,0 +1,45 @@
+﻿@model Lab07_LTW.Models.KhachHang
+
+@{
+    ViewData["Title"] = "Chi tiết khách hàng";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-info text-white">
+            <h4 class="mb-0">Chi tiết khách hàng</h4>
+        </div>
+
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">Mã khách hàng</dt>
+                <dd class="col-sm-9">@Model.MaKhachHang</dd>
+
+                <dt class="col-sm-3">Họ tên</dt>
+                <dd class="col-sm-9">@Model.HoTenKhachHang</dd>
+
+                <dt class="col-sm-3">Email</dt>
+                <dd class="col-sm-9">@Model.Email</dd>
+
+                <dt class="col-sm-3">Điện thoại</dt>
+                <dd class="col-sm-9">@Model.DienThoai</dd>
+
+                <dt class="col-sm-3">Địa chỉ</dt>
+                <dd class="col-sm-9">@Model.DiaChi</dd>
+
+                <dt class="col-sm-3">Ngày đăng ký</dt>
+                <dd class="col-sm-9">@Model.NgayDangKy?.ToString("dd/MM/yyyy")</dd>
+
+                <dt class="col-sm-3">Trạng thái</dt>
+                <dd class="col-sm-9">
+                    @(Model.TrangThai == 1 ? "Hoạt động" : "Ngưng")
+                </dd>
+            </dl>
+
+            <div class="d-flex justify-content-between mt-4">
+                <a asp-action="Index" class="btn btn-secondary">← Quay lại</a>
+                <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">✏️ Sửa</a>
+            </div>
+        </div>
+    </div>
+</div>

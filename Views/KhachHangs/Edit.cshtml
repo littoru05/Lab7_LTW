@@ -1,0 +1,62 @@
+﻿@model Lab07_LTW.Models.KhachHang
+
+@{
+    ViewData["Title"] = "Sửa thông tin khách hàng";
+}
+
+<div class="container mt-4">
+    <div class="card shadow border-0 rounded-3">
+        <div class="card-header bg-warning text-white">
+            <h4 class="mb-0">Cập nhật thông tin khách hàng</h4>
+        </div>
+
+        <div class="card-body">
+            <form asp-action="Edit">
+                <input type="hidden" asp-for="Id" />
+
+                <div class="mb-3">
+                    <label asp-for="MaKhachHang" class="form-label"></label>
+                    <input asp-for="MaKhachHang" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="HoTenKhachHang" class="form-label"></label>
+                    <input asp-for="HoTenKhachHang" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label"></label>
+                    <input asp-for="Email" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="DienThoai" class="form-label"></label>
+                    <input asp-for="DienThoai" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="DiaChi" class="form-label"></label>
+                    <input asp-for="DiaChi" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="NgayDangKy" class="form-label"></label>
+                    <input asp-for="NgayDangKy" type="date" class="form-control" />
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="TrangThai" class="form-label"></label>
+                    <select asp-for="TrangThai" class="form-select">
+                        <option value="1" selected="@(Model.TrangThai == 1)">Hoạt động</option>
+                        <option value="0" selected="@(Model.TrangThai == 0)">Ngưng</option>
+                    </select>
+                </div>
+
+                <div class="d-flex justify-content-between">
+                    <a asp-action="Index" class="btn btn-secondary">← Quay lại</a>
+                    <button type="submit" class="btn btn-warning text-white">💾 Lưu thay đổi</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
